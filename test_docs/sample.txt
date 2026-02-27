@@ -1,0 +1,1 @@
+RAG (Retrieval-Augmented Generation) is a technique that combines retrieval systems with generative AI models. It enhances response accuracy by providing relevant context to the language model. RAG systems can search through documents and use that information to generate more accurate answers.
